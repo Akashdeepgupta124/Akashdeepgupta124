@@ -1,43 +1,24 @@
-<h2 align="left">Hi 👋! My name is Akash Deep Gupta  a Passionate front-end developer proficient in Java and Python. Transitioning to full-stack development. Committed to crafting seamless user experiences.</h2>
+## Hi 👋! I'm Akash Deep Gupta
 
-###
+<h2 align="left">AI/ML Engineer | Generative AI Developer | LLM & Agentic AI Enthusiast</h2>
 
-<img align="right" height="150" src="https://media.giphy.com/media/RbDKaczqWovIugyJmW/giphy.gif"  />
+I'm an AI/ML Engineer passionate about building intelligent, scalable, and production-ready AI solutions. My work focuses on Generative AI, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), NLP, Document Intelligence, and Agentic AI systems.
 
-###
+I enjoy building end-to-end AI applications, fine-tuning open-source models, developing intelligent automation pipelines, and deploying AI solutions using modern backend technologies.
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="30" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="30" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original-wordmark.svg" height="30" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/wordpress/wordpress-original.svg" height="30" alt="wordpress logo"  />
-</div>
+### 🚀 Core Technologies
+- **AI/ML:** PyTorch, Scikit-learn, Hugging Face, Transformers
+- **Generative AI:** LLMs, Prompt Engineering, Fine-tuning, LoRA/QLoRA
+- **RAG & Agents:** LangChain, LangGraph, CrewAI, AutoGen, MCP
+- **Backend:** Python, FastAPI, Django, REST APIs
+- **Document AI:** OCR, Information Extraction, Document Classification
+- **Databases & Infrastructure:** PostgreSQL, MySQL, Qdrant, Docker, AWS
 
-###
+### 🎯 What I'm Working On
+- Building domain-specific AI and enterprise-grade GenAI solutions.
+- Fine-tuning and self-hosting open-source language and vision models.
+- Developing multi-agent systems and intelligent automation workflows.
+- Exploring efficient, scalable, and sovereign AI architectures.
 
-<div align="left">
-  <a href="@akash.kishu" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="instagram logo"  />
-  </a>
-  <a href="akashdeepgupta124@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo"  />
-  </a>
-  <a href="https://www.linkedin.com/in/akash-deep-gupta-460ba3215/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
-  </a>
-</div>
-
-###
+### 🤝 Let's Connect
+Always open to discussing AI/ML, Generative AI, open-source models, and innovative ideas.
